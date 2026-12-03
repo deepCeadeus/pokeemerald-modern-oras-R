@@ -6948,7 +6948,11 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
     {
     gBattleMovePower = (130 * gBattleMovePower) / 100;
     }
-    
+    //Technician
+    if (attacker->ability == ABILITY_TECHNICIAN && gBattleMovePower < 61 
+            && gBattleScripting.dmgMultiplier < 2)
+        gBattleMovePower = (150 * gBattleMovePower) / 100;
+    //Others    
     if (type == TYPE_ELECTRIC && AbilityBattleEffects(ABILITYEFFECT_FIELD_SPORT, 0, 0, ABILITYEFFECT_MUD_SPORT, 0))
         gBattleMovePower /= 2;
     if (type == TYPE_FIRE && AbilityBattleEffects(ABILITYEFFECT_FIELD_SPORT, 0, 0, ABILITYEFFECT_WATER_SPORT, 0))
@@ -8488,6 +8492,12 @@ u8 GetAbilityBySpecies(u16 species, u8 abilityNum)
             || species == SPECIES_SUICUNE
             || species == SPECIES_HO_OH
             || species == SPECIES_LUGIA
+            || species == SPECIES_CELEBI
+            || species == SPECIES_KYOGRE
+            || species == SPECIES_GROUDON
+            || species == SPECIES_RAYQUAZA
+            || species == SPECIES_LATIOS
+            || species == SPECIES_LATIAS
             || species == SPECIES_DEOXYS_ATTACK
             || species == SPECIES_DEOXYS_DEFENSE
             || species == SPECIES_DEOXYS_SPEED)

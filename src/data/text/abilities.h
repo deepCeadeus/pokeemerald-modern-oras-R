@@ -99,6 +99,9 @@ static const u8 sBerserkDescription[] = _("Boosts Sp.Atk at half HP.");
 static const u8 sDefiantDescription[] = _("Stats lowered, Rage builds.");
 static const u8 sLegendPlateDescription[] = _("Boosts Judgment.");
 static const u8 sStrongJawDescription[] = _("Boosts biting moves.");
+static const u8 sSolidRockDescription[] = _("Weakens SE damage to user.");
+static const u8 sTechnicianDescription[] = _("Powers up weaker moves.");
+static const u8 sTintedLensDescription[] = _("Boosts ineffective moves.");
 
 const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
 {
@@ -202,6 +205,9 @@ const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
     [ABILITY_DEFIANT] = _("Defiant"),
     [ABILITY_LEGEND_PLATE] = _("Legend Plate"),
     [ABILITY_STRONG_JAW] = _("Strong Jaw"),
+    [ABILITY_SOLID_ROCK]  = _("Solid Rock"),
+    [ABILITY_TECHNICIAN]  = _("Technician"),
+    [ABILITY_TINTED_LENS]  = _("Tinted Lens"),
 };
 
 const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
@@ -306,4 +312,7 @@ const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
     [ABILITY_DEFIANT] = sDefiantDescription,
     [ABILITY_LEGEND_PLATE] = sLegendPlateDescription,
     [ABILITY_STRONG_JAW] = sStrongJawDescription,
+    [ABILITY_SOLID_ROCK]  = sSolidRockDescription,
+    [ABILITY_TECHNICIAN]  = sTechnicianDescription,
+    [ABILITY_TINTED_LENS]  = sTintedLensDescription,
 };

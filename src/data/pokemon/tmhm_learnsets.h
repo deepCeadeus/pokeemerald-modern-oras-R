@@ -263,6 +263,7 @@ const union {
     } },
 
     [SPECIES_BUTTERFREE] = { .learnset = {
+        .CALM_MIND = TRUE,
         .TOXIC = TRUE,
         .HIDDEN_POWER = TRUE,
         .SUNNY_DAY = TRUE,
@@ -277,6 +278,7 @@ const union {
         .PSYCHIC = TRUE,
         .SHADOW_BALL = TRUE,
         .DOUBLE_TEAM = TRUE,
+        .SLUDGE_BOMB = TRUE,
         .AERIAL_ACE = TRUE,
         .FACADE = TRUE,
         .SECRET_POWER = TRUE,
