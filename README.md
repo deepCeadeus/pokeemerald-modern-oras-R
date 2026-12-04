@@ -635,6 +635,8 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Goldeen + Seaking (Territorial goldfish/betta)
   - Barboach + Whiscash (Territorial catfish)
   - Beautifly
+  - Latios
+  - Latias
 
 **Run Away** 
 - Electivire gets reworked Run Away as it is closer to Motor Drive/Rattled. 
@@ -652,7 +654,30 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Porygon2
 - Unown (also has levitate)
   - Unown has new movepool + Buffed Stats
- 
+  
+**Technician**
+- Hitmontop
+- Smeargle
+- Scyther (also gets sharpness ability 1.2x + gets stab on slash) 
+- Scizor (also gets metal coat custom ability)
+Note: this is still a 1.5x buff to moves under 61bp. Scizor was balanced around the exclusion of bullet punch, new move additions ,abilities, and improved weather setting.
+
+**Solid Rock**
+- Regirock
+- Rhyperior
+Note: this is 3/4x super effective damage
+
+**Tinted Lens** 
+- Butterfree
+- Venonat
+- Venomoth
+- Celebi (still has natural cure)
+- Nincada
+- Ninjask
+- Illumise
+- Yanmega
+- Wyrdeer
+Note: this is a 2x buff to not very effective moves
 ---
 
 ## Type-Changing Abilities

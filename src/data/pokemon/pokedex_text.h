@@ -737,10 +737,10 @@ const u8 gMrMimePokedexText[] = _(
     "imaginary object does become real.");
 
 const u8 gScytherPokedexText[] = _(
-    "Its blindingly fast speed adds to the\n"
-    "sharpness of its twin forearm scythes.\n"
-    "The scythes can slice through thick logs\n"
-    "in one wicked stroke.");
+    "The sharp scythes on its forearms become\n"
+    "increasingly sharp by cutting through\n"
+    "hard objects. In battle it has a natural\n"
+    "affinity for the move slash.");
 
 const u8 gJynxPokedexText[] = _(
     "A Jynx sashays rhythmically as if it were\n"
@@ -845,14 +845,14 @@ const u8 gKabutoPokedexText[] = _(
     "have not changed for 300 million years.");
 
 const u8 gKabutopsPokedexText[] = _(
-    "Kabutops once swam underwater to hunt \n"
-    "for prey. It was apparently evolving from\n"
-    "being a water dweller to living on land as\n"
-    "evident from changes in its gills and legs.");
+    "A slim and fast swimmer. It slashes prey\n"
+    "with its sharp sickles and drinks the\n"
+    "body fluids. In battle it has a natural\n"
+    "affinity for the move slash.");
 
 const u8 gAerodactylPokedexText[] = _(
-    "of dinosaurs. It was regenerated from DNA\n"
     "Aerodactyl is a Pokémon from the age\n"
+    "of dinosaurs. It was regenerated from DNA\n"
     "extracted from amber. It is imagined to\n"
     "have been the king of the skies.");
 
@@ -1649,10 +1649,10 @@ const u8 gNuzleafPokedexText[] = _(
     "the nose is gripped.");
 
 const u8 gShiftryPokedexText[] = _(
-    "It is said to arrive on chilly, wintry winds.\n"
-    "Feared from long ago as the guardian of\n"
-    "forests, this Pokémon lives in a deep\n"
-    "forest where people do not venture.");
+    "By flapping its leafy fan, it can whip up\n"
+    "gusts of 100 ft/second that can level\n"
+    "houses. This Pokémon does increased\n"
+    "damage with flying type moves.");
 
 const u8 gTaillowPokedexText[] = _(
     "Although it is small, it is very courageous.\n"

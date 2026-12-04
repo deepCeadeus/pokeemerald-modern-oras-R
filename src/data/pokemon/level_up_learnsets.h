@@ -2311,6 +2311,7 @@ static const u16 sScytherLevelUpLearnset[] = {
     LEVEL_UP_MOVE(49, MOVE_U_TURN),
     LEVEL_UP_MOVE(53, MOVE_AIR_SLASH),
     LEVEL_UP_MOVE(57, MOVE_SWORDS_DANCE),
+    LEVEL_UP_MOVE(62, MOVE_PSYCHO_CUT),
     LEVEL_UP_END
 };
 

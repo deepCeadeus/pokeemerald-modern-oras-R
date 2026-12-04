@@ -750,6 +750,7 @@ const u16 gEggMoves[] = {
               MOVE_SONIC_BOOM,
               MOVE_BATON_PASS,
               MOVE_PURSUIT,
+              MOVE_MEGAHORN,
               MOVE_SIGNAL_BEAM),
 
     egg_moves(CHINCHOU,
