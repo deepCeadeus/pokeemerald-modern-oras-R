@@ -45,10 +45,18 @@ ORAS Tileset fixes
 ## Compatibility
 
 ### Transfer Compatibility
-Pokémon using original moves and original abilities should generally transfer and function as expected. (TESTING)
+Pokémon using original moves and original abilities should generally transfer and function as expected. (TESTING) 
+
+Most trades should work as long as the moves draw from the original game moves. For this reason trades back to original modern emerald need to use the same moves and ability slots (they cant have moves or abilities I have added. example: Sucker Punch and ability Defiant).
+
+The same applies to the pokedex. Deoxys forms do not work. The normal form deoxys will change form to correct one in game. Example: Modern Emerald Deoxys normal form to Vanilla Leaf Green will appear as defense form in trade. 
 
 ### Record Mixing
 Mixing records with original games remains largely compatible.
+
+Make sure to use slot one abilities as some pokemon from original games do not have slot 2 abilities. Otherwise it will have a empty ability in the vanilla game secret base battle.
+
+The same applies to the pokedex. Deoxys forms do not work. The normal form deoxys will change form to correct one in game. Example Modern Emerald Deoxys normal form to Vanilla Leaf Green will appear as defense form. 
 
 ### Abilities
 Many Pokémon received new secondary abilities. Most if not all retain at least **1** original ability. Most abilities recieved a buff. 
@@ -502,7 +510,6 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 	- If you last long enough for that its fair game the way I see it.
 
 **Multitype**
-- REMOVED: damage boost from matching correct hold items to attack types. Arceus retained Normal type.
 - NEW: Type changes based on hold item effect.
     - Works on switch in and displays message of type change.     
     - Applies correct type STAB.
@@ -968,6 +975,11 @@ The goal is for longer chains to feel increasingly rewarding while keeping the s
 | **Sp. Defense** |    31   |    31   |    31   |    31    |    31   |    31   |    31   |    31   |
 | **Speed**       |    30   |    31   |    31   |    30    |    30   |    31   |    31   |    31   |
 | **Total IVs**   | **184** | **184** | **186** |  **184** | **186** | **186** | **188** | **186** |
+
+# Modern Emerald R specific Credits 
+- Exhaulted emerald was refrenced when adding sucker punch and u-turn but made by myself.
+
+- Technician, Solid Rock, and Tinted Lens were ported from Rekindled Red into Astral Emerald (another modern emerald fork) then imported here commit 4bc1b550c7571f535e421041ea9b558e7b6b0b3f
 
 # BASE MODERN EMERALD DOCUMENTS AND INFO
 This is a decompilation of Pokémon Emerald, edited to be "Pokémon Modern Emerald".
