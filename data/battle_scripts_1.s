@@ -4224,6 +4224,12 @@ BattleScript_LightningRodActivates::
 	printstring STRINGID_PKMNRAISEDSPATK
 	waitmessage B_WAIT_TIME_LONG
 	end3
+
+BattleScript_BerserkActivates::
+	playanimation BS_TARGET, B_ANIM_STATS_CHANGE, sB_ANIM_ARG1
+	printstring STRINGID_PKMNRAISEDSPATK
+	waitmessage B_WAIT_TIME_LONG
+	return
 	
 BattleScript_GutsActivates::
 	playanimation BS_ATTACKER, B_ANIM_STATS_CHANGE, sB_ANIM_ARG1

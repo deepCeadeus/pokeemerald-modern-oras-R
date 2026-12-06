@@ -6873,9 +6873,9 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
         //gBattleMovePower = (150 * gBattleMovePower) / 100;
     if (attacker->ability == ABILITY_ILLUMINATE && moveType == TYPE_ELECTRIC)
         gBattleMovePower = (110 * gBattleMovePower) / 100;
-    //TESTING FOR LORD HELIX
-    if (attacker->ability == ABILITY_BERSERK && attacker->hp <= (attacker->maxHP / 2))
-    	spAttack = (150 * spAttack) / 100;
+    //TESTING FOR LORD HELIX This is a guts clone version of berserk
+    //if (attacker->ability == ABILITY_BERSERK && attacker->hp <= (attacker->maxHP / 2))
+    	//spAttack = (150 * spAttack) / 100;
     // rivary test code
     if (attacker->ability == ABILITY_RIVALRY)
     {

@@ -79,6 +79,7 @@ void HandleAction_UseMove(void)
 {
     u8 side;
     u8 var = 4;
+    u8 i;
 
     gBattlerAttacker = gBattlerByTurnOrder[gCurrentTurnActionNumber];
 
@@ -287,7 +288,15 @@ void HandleAction_UseMove(void)
 
     if (gBattleTypeFlags & BATTLE_TYPE_ARENA)
         BattleArena_AddMindPoints(gBattlerAttacker);
+    // Record which battlers were above half HP before the move. for berserk
 
+    for (i = 0; i < gBattlersCount; i++)
+{
+    gBattleStruct->wasAboveHalfHp[i] =
+        gBattleMons[i].hp > gBattleMons[i].maxHP / 2;
+}
+//
+    
     gCurrentActionFuncId = B_ACTION_EXEC_SCRIPT;
 }
 
@@ -3172,6 +3181,25 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                     effect++;
                 }
                 break;
+            //testing
+            case ABILITY_BERSERK:
+    if (gBattleMons[gBattlerTarget].hp != 0
+        && gBattlerAttacker != gBattlerTarget
+        && gBattleStruct->wasAboveHalfHp[gBattlerTarget]
+        && gBattleMons[gBattlerTarget].hp <= gBattleMons[gBattlerTarget].maxHP / 2
+        && gBattleMons[gBattlerTarget].statStages[STAT_SPATK] < MAX_STAT_STAGE)
+    {
+    	gBattleStruct->wasAboveHalfHp[gBattlerTarget] = FALSE;
+    	
+        gBattleMons[gBattlerTarget].statStages[STAT_SPATK]++;
+        gBattleScripting.animArg1 = STAT_ANIM_PLUS1 + STAT_SPATK;
+        gBattleScripting.animArg2 = 0;
+        BattleScriptPushCursor();
+        gBattlescriptCurrInstr = BattleScript_BerserkActivates;
+        gBattleScripting.battler = gBattlerTarget;
+        effect++;
+    }
+    break;
             case ABILITY_CUTE_CHARM:
                 if (!(gMoveResultFlags & MOVE_RESULT_NO_EFFECT)
                  && gBattleMons[gBattlerAttacker].hp != 0
@@ -3520,6 +3548,12 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
     }
 
     return effect;
+}
+//for berserk
+static bool8 HadMoreThanHalfHpNowDoesnt(u8 battler)
+{
+    return gBattleStruct->wasAboveHalfHp[battler]
+        && gBattleMons[battler].hp <= gBattleMons[battler].maxHP / 2;
 }
 
 void BattleScriptExecute(const u8 *BS_ptr)
