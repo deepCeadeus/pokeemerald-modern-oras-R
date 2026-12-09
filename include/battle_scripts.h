@@ -233,6 +233,8 @@ extern const u8 BattleScript_GutsActivates[];
 extern const u8 BattleScript_GemStatPickupEnd2[];
 extern const u8 BattleScript_MarvelScaleActivates[];
 extern const u8 BattleScript_BerserkActivates[];
+extern const u8 BattleScript_DefiantActivates[];
+extern const u8 BattleScript_DefiantActivatesSharply[];
 //tx_randomizer_and_challenges
 extern const u8 BattleScript_Safari_OneTypeChallengeCaptureBlocked[];
 extern const u8 BattleScript_Safari_NuzlockeCaptureBlocked[];

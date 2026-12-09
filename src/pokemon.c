@@ -6687,7 +6687,7 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
     }
     if (attacker->ability == ABILITY_HUSTLE)
         attack = (150 * attack) / 100;
-    if (attacker->ability == ABILITY_TOUGH_CLAWS)
+    if (attacker->ability == ABILITY_TOUGH_CLAWS && (gBattleMoves[move].flags & FLAG_MAKES_CONTACT))
         attack = (120 * attack) / 100;   
     if (attacker->ability == ABILITY_HYPER_CUTTER && (gCurrentMove == MOVE_VICE_GRIP))
         attack = (120 * attack) / 100;
@@ -6700,10 +6700,10 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
     if (attacker->ability == ABILITY_STRONG_JAW && (gCurrentMove == MOVE_BITE || gCurrentMove == MOVE_CRUNCH || gCurrentMove == MOVE_FIRE_FANG || gCurrentMove == MOVE_HYPER_FANG || gCurrentMove == MOVE_ICE_FANG || gCurrentMove == MOVE_POISON_FANG || gCurrentMove == MOVE_THUNDER_FANG))
         attack = (150 * attack) / 100;      
     if (attacker->ability == ABILITY_IRON_FIST && (gCurrentMove == MOVE_FIRE_PUNCH || gCurrentMove == MOVE_ICE_PUNCH || gCurrentMove == MOVE_THUNDER_PUNCH || gCurrentMove == MOVE_MACH_PUNCH || gCurrentMove == MOVE_SHADOW_PUNCH || gCurrentMove == MOVE_DIZZY_PUNCH || gCurrentMove == MOVE_DYNAMIC_PUNCH || gCurrentMove == MOVE_FOCUS_PUNCH || gCurrentMove == MOVE_COMET_PUNCH || gCurrentMove == MOVE_MEGA_PUNCH || gCurrentMove == MOVE_SUCKER_PUNCH))
-    	attack = (120 * attack) / 100; 
+    	attack = (120 * attack) / 100;
     if (attacker->ability == ABILITY_RECKLESS && (gCurrentMove == MOVE_JUMP_KICK || gCurrentMove == MOVE_TAKE_DOWN || gCurrentMove == MOVE_SUBMISSION || gCurrentMove == MOVE_HI_JUMP_KICK || gCurrentMove == MOVE_STRUGGLE || gCurrentMove == MOVE_DOUBLE_EDGE || gCurrentMove == MOVE_VOLT_TACKLE || gCurrentMove == MOVE_HEAD_SMASH))
         attack = (120 * attack) / 100; 
-    if (attacker->ability == ABILITY_SHARPNESS && (gCurrentMove == MOVE_AERIAL_ACE || gCurrentMove == MOVE_AIR_CUTTER || gCurrentMove == MOVE_AIR_SLASH || gCurrentMove == MOVE_CUT || gCurrentMove == MOVE_FURY_CUTTER || gCurrentMove == MOVE_LEAF_BLADE || gCurrentMove == MOVE_PSYCHO_CUT || gCurrentMove == MOVE_SLASH || gCurrentMove == MOVE_STONE_AXE || gCurrentMove == MOVE_NIGHT_SLASH))
+    if (attacker->ability == ABILITY_SHARPNESS && (gCurrentMove == MOVE_AERIAL_ACE || gCurrentMove == MOVE_AIR_CUTTER || gCurrentMove == MOVE_AIR_SLASH || gCurrentMove == MOVE_CUT || gCurrentMove == MOVE_FURY_CUTTER || gCurrentMove == MOVE_LEAF_BLADE || gCurrentMove == MOVE_PSYCHO_CUT || gCurrentMove == MOVE_SLASH || gCurrentMove == MOVE_STONE_AXE || gCurrentMove == MOVE_NIGHT_SLASH || gCurrentMove == MOVE_RAZOR_LEAF))
     {
        spAttack = (120 * spAttack) / 100;
        attack = (120 * attack) / 100;

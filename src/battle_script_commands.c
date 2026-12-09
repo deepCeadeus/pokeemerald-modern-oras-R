@@ -5102,20 +5102,30 @@ static void Cmd_moveend(void)
                 gBattlescriptCurrInstr = BattleScript_RageIsBuilding;
                 effect = TRUE;
             }
-            // GEN 3 style Plus 1 stage.
-            else if (sDefiantPending
-         && gBattleMons[gBattlerTarget].ability == ABILITY_DEFIANT
-         && gBattleMons[gBattlerTarget].hp != 0
-         && gBattleMons[gBattlerTarget].statStages[STAT_ATK] < MAX_STAT_STAGE)
-{
-    sDefiantPending = FALSE;
+            // Defiant 
+            if (sDefiantPending
+    		&& gBattleMons[gBattlerTarget].ability == ABILITY_DEFIANT
+    		&& gBattleMons[gBattlerTarget].hp != 0)
+	    {
+    		sDefiantPending = FALSE; //clear flag before stat change check
 
-    gBattleMons[gBattlerTarget].statStages[STAT_ATK]++;
-
-    BattleScriptPushCursor();
-    gBattlescriptCurrInstr = BattleScript_RageIsBuilding;
-    effect = TRUE;
-}
+    		if (gBattleMons[gBattlerTarget].statStages[STAT_ATK] < MAX_STAT_STAGE)
+    		{
+        		if (gBattleMons[gBattlerTarget].statStages[STAT_ATK] > MAX_STAT_STAGE - 2)
+            	    {
+            	    	gBattleMons[gBattlerTarget].statStages[STAT_ATK] = MAX_STAT_STAGE;
+            	    	BattleScriptPushCursor();
+        	    	gBattlescriptCurrInstr = BattleScript_DefiantActivates;
+            	    }
+        		else
+            	    {
+            	    	gBattleMons[gBattlerTarget].statStages[STAT_ATK] += 2;
+		    	BattleScriptPushCursor();
+		    	gBattlescriptCurrInstr = BattleScript_DefiantActivatesSharply;
+		    }
+        	effect = TRUE;
+    		}
+	    }
             gBattleScripting.moveendState++;
             break;
         case MOVEEND_DEFROST: // defrosting check

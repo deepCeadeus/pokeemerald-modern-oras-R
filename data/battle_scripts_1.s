@@ -4230,6 +4230,18 @@ BattleScript_BerserkActivates::
 	printstring STRINGID_PKMNRAISEDSPATK
 	waitmessage B_WAIT_TIME_LONG
 	return
+
+BattleScript_DefiantActivatesSharply::
+	playanimation BS_TARGET, B_ANIM_STATS_CHANGE, sB_ANIM_ARG1
+	printstring STRINGID_DEFIANTRAISEDATK
+	waitmessage B_WAIT_TIME_LONG
+	return
+
+BattleScript_DefiantActivates::
+	playanimation BS_TARGET, B_ANIM_STATS_CHANGE, sB_ANIM_ARG1
+	printstring STRINGID_DEFIANTINTIMIDATE
+	waitmessage B_WAIT_TIME_LONG
+	return
 	
 BattleScript_GutsActivates::
 	playanimation BS_ATTACKER, B_ANIM_STATS_CHANGE, sB_ANIM_ARG1
@@ -4313,7 +4325,6 @@ BattleScript_IntimidateActivatesLoop:
 	jumpifability BS_TARGET, ABILITY_CLEAR_BODY, BattleScript_IntimidatePrevented
 	jumpifability BS_TARGET, ABILITY_HYPER_CUTTER, BattleScript_IntimidatePrevented
 	jumpifability BS_TARGET, ABILITY_DEFIANT, BattleScript_IntimidatePrevented
-	jumpifability BS_TARGET, ABILITY_WHITE_SMOKE, BattleScript_IntimidatePrevented
 	jumpifability BS_TARGET, ABILITY_OBLIVIOUS, BattleScript_IntimidatePrevented
 	jumpifability BS_TARGET, ABILITY_OWN_TEMPO, BattleScript_IntimidatePrevented
 	jumpifability BS_TARGET, ABILITY_INNER_FOCUS, BattleScript_IntimidatePrevented
@@ -4332,7 +4343,19 @@ BattleScript_IntimidatePrevented:
 	pause B_WAIT_TIME_SHORT
 	printstring STRINGID_PREVENTEDFROMWORKING
 	waitmessage B_WAIT_TIME_LONG
+	jumpifability BS_TARGET, ABILITY_DEFIANT, BattleScript_DefiantIntimidate
 	goto BattleScript_IntimidateActivatesLoopIncrement
+BattleScript_DefiantIntimidate:
+    	jumpifstat BS_TARGET, CMP_EQUAL, STAT_ATK, MAX_STAT_STAGE, BattleScript_IntimidateActivatesLoopIncrement
+    	pause B_WAIT_TIME_SHORT
+    	setstatchanger STAT_ATK, 1, FALSE
+    	statbuffchange STAT_CHANGE_NOT_PROTECT_AFFECTED | STAT_CHANGE_ALLOW_PTR, BattleScript_IntimidateActivatesLoopIncrement
+    	setgraphicalstatchangevalues
+    	playanimation BS_TARGET, B_ANIM_STATS_CHANGE, sB_ANIM_ARG1
+    	printstring STRINGID_DEFIANTINTIMIDATE
+    	//printfromtable gStatUpStringIds
+    	waitmessage B_WAIT_TIME_LONG
+    	goto BattleScript_IntimidateActivatesLoopIncrement	
 
 BattleScript_DroughtActivates::
 	pause B_WAIT_TIME_SHORT
