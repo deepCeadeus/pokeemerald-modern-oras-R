@@ -6700,13 +6700,13 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
     if (attacker->ability == ABILITY_STRONG_JAW && (gCurrentMove == MOVE_BITE || gCurrentMove == MOVE_CRUNCH || gCurrentMove == MOVE_FIRE_FANG || gCurrentMove == MOVE_HYPER_FANG || gCurrentMove == MOVE_ICE_FANG || gCurrentMove == MOVE_POISON_FANG || gCurrentMove == MOVE_THUNDER_FANG))
         attack = (150 * attack) / 100;      
     if (attacker->ability == ABILITY_IRON_FIST && (gCurrentMove == MOVE_FIRE_PUNCH || gCurrentMove == MOVE_ICE_PUNCH || gCurrentMove == MOVE_THUNDER_PUNCH || gCurrentMove == MOVE_MACH_PUNCH || gCurrentMove == MOVE_SHADOW_PUNCH || gCurrentMove == MOVE_DIZZY_PUNCH || gCurrentMove == MOVE_DYNAMIC_PUNCH || gCurrentMove == MOVE_FOCUS_PUNCH || gCurrentMove == MOVE_COMET_PUNCH || gCurrentMove == MOVE_MEGA_PUNCH || gCurrentMove == MOVE_SUCKER_PUNCH))
-    	attack = (120 * attack) / 100;
+    	attack = (130 * attack) / 100;
     if (attacker->ability == ABILITY_RECKLESS && (gCurrentMove == MOVE_JUMP_KICK || gCurrentMove == MOVE_TAKE_DOWN || gCurrentMove == MOVE_SUBMISSION || gCurrentMove == MOVE_HI_JUMP_KICK || gCurrentMove == MOVE_STRUGGLE || gCurrentMove == MOVE_DOUBLE_EDGE || gCurrentMove == MOVE_VOLT_TACKLE || gCurrentMove == MOVE_HEAD_SMASH))
-        attack = (120 * attack) / 100; 
+        attack = (125 * attack) / 100; 
     if (attacker->ability == ABILITY_SHARPNESS && (gCurrentMove == MOVE_AERIAL_ACE || gCurrentMove == MOVE_AIR_CUTTER || gCurrentMove == MOVE_AIR_SLASH || gCurrentMove == MOVE_CUT || gCurrentMove == MOVE_FURY_CUTTER || gCurrentMove == MOVE_LEAF_BLADE || gCurrentMove == MOVE_PSYCHO_CUT || gCurrentMove == MOVE_SLASH || gCurrentMove == MOVE_STONE_AXE || gCurrentMove == MOVE_NIGHT_SLASH || gCurrentMove == MOVE_RAZOR_LEAF))
     {
-       spAttack = (120 * spAttack) / 100;
-       attack = (120 * attack) / 100;
+       spAttack = (130 * spAttack) / 100;
+       attack = (130 * attack) / 100;
     }
     //Early Bird
     if (attacker->ability == ABILITY_EARLY_BIRD && (gCurrentMove == MOVE_QUICK_ATTACK || gCurrentMove == MOVE_NIGHT_SHADE || gCurrentMove == MOVE_MACH_PUNCH || gCurrentMove == MOVE_SUCKER_PUNCH || gCurrentMove == MOVE_EXTREME_SPEED || gCurrentMove == MOVE_FAKE_OUT))
@@ -6720,14 +6720,14 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
     if (ABILITY_ON_FIELD2(ABILITY_MINUS))
         spAttack = (150 * spAttack) / 100;
     else
-        spAttack = (110 * spAttack) / 100;
+        spAttack = (120 * spAttack) / 100;
     }
     if (attacker->ability == ABILITY_MINUS)
     {
     if (ABILITY_ON_FIELD2(ABILITY_PLUS))
         spAttack = (150 * spAttack) / 100;
     else
-        spAttack = (110 * spAttack) / 100;
+        spAttack = (120 * spAttack) / 100;
     }
     if ((gSaveBlock2Ptr->optionsDifficulty == 2))
     {
@@ -6872,7 +6872,7 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
     //if (attacker->ability == ABILITY_ADAPTABILITY && moveType == TYPE_NORMAL)
         //gBattleMovePower = (150 * gBattleMovePower) / 100;
     if (attacker->ability == ABILITY_ILLUMINATE && moveType == TYPE_ELECTRIC)
-        gBattleMovePower = (110 * gBattleMovePower) / 100;
+        gBattleMovePower = (120 * gBattleMovePower) / 100;
     //TESTING FOR LORD HELIX This is a guts clone version of berserk
     //if (attacker->ability == ABILITY_BERSERK && attacker->hp <= (attacker->maxHP / 2))
     	//spAttack = (150 * spAttack) / 100;
