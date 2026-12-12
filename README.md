@@ -471,13 +471,13 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Sharpedo still has Rough Skin but has Speed Boost for second ability.
 
 **Plus & Minus**
-- 1.1× damage boost outside Double Battles.
+- 1.2× damage boost outside Double Battles.
 - Given to:
   - Pikachu
   - Mareep line
 
 **Illuminate**
-- 1.1× boost to Electric-type attacks. (Standard in base Modern Emerald)
+- 1.2× boost to Electric-type attacks. (Standard in base Modern Emerald)
 - 10% accuracy loss on opponents targeting pokemon with illuminate
 
 **Run Away**
@@ -542,10 +542,11 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Hitmontop
   - Deoxys-A
   - Beedrill
+		- Blaziken + Evo
   - *REDACTED*
 
 **Iron Fist**
-- 1.2× boost to punching moves.
+- 1.3× boost to punching moves.
 - Given to:
   - Hitmonchan
   - Breloom
@@ -554,7 +555,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Dusknoir
 
 **Reckless**
-- 1.2× boost to recoil moves.
+- 1.25× boost to recoil moves.
 - Given to:
   - Hitmonlee
   - Rhyperior
@@ -565,20 +566,22 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Machop
 
 **Berserk**
-- 1.5× Special Attack below 50% HP. (its a multiplier like gen 3 Guts)
+- 1.5× Special Attack below 50% HP. Works like modern version.
 - Given to:
   - Omastar (**LORD HELIX**)
   - Farigiraf
   - Deoxys-D
   - Houndoom
+		- Typhlosion + evo
   - *REDACTED*
 
 **Sharpness**
-- 1.2× boost to slicing moves.
+- 1.3× boost to slicing moves.
 - Given to:
   - Gallade
   - Kleavor
   - Scyther
+		- Sceptile + evo
 
 **Tough Claws**
 - 1.2× boost to contact (PHYSICAL) moves.
@@ -591,6 +594,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Metang
   - Beldum
   - Aerodactyl 
+		- Charizard + evo
 
 **Skill Link**
 - Given to:
@@ -601,6 +605,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 **Strong Jaw**
 - Granbull (Got lots of biting moves)
 - Retains 1.5x boost because on granbull none of the moves get STAB
+- Feraligatr + evo
 
 **Super Luck**
 - Replaces Sniper on most affected Pokémon.
@@ -620,7 +625,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - *REDACTED*
 
 **Defiant**
-- Gives 1 Attack stat stage instead of 2 (made it immune to intimidate for this reason)
+- Modernized to give +2 atk and scripted messages for cases of + 1 atk
 - Given to:
   - Mankey
   - Primeape
@@ -667,6 +672,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Smeargle
 - Scyther (also gets sharpness ability 1.2x + gets stab on slash) 
 - Scizor (also gets metal coat custom ability)
+- Blastoise + evo
 Note: this is still a 1.5x buff to moves under 61bp. Scizor was balanced around the exclusion of bullet punch, new move additions ,abilities, and improved weather setting.
 
 **Solid Rock**
@@ -684,6 +690,7 @@ Note: this is 3/4x super effective damage
 - Illumise
 - Yanmega
 - Wyrdeer
+- Meganium + evo
 Note: this is a 2x buff to not very effective moves
 ---
 
