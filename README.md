@@ -405,6 +405,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 
 **Water Veil**
 - Added a 1/16 HP recovery unconditional. (think aqua ring)
+- second ability on Kyogre
 
 **Early Bird**
 - Recovers 1/8 HP while sleeping each turn.
@@ -423,6 +424,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 **Magma Armor**
 - Retains orignial anti freeze but adds water resistance (damage/2) 
 - Camerupt and Magcargo get 2x super effective instead of 4x from water.
+- second ability on Groudon
 
 **Oblivious**
 - Intimidate prevented
@@ -539,7 +541,6 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Corphish
   - Crawdaunt
   - Porygon-Z (also has Transistor)
-  - Hitmontop
   - Deoxys-A
   - Beedrill
 		- Blaziken + Evo
@@ -573,6 +574,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Deoxys-D
   - Houndoom
 		- Typhlosion + evo
+		- Rayquaza
   - *REDACTED*
 
 **Sharpness**
@@ -636,6 +638,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Poochyena
   - Vigoroth
   - Regigigas (also got Guts)
+		- Swampert + evo
   - *REDACTED*
 
 **Rivalry**
