@@ -362,7 +362,7 @@ Available on:
 
 ###  THUNDEROUS KICK
 - same as modern emerald 3.6 (resetes12)
--90bp 100% def down
+- 90bp 100% def down
 
 ### FIERY WRATH
 - modified from modern emerald 3.6 (resetes12)
@@ -543,7 +543,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Porygon-Z (also has Transistor)
   - Deoxys-A
   - Beedrill
-		- Blaziken + Evo
+  - Blaziken + Evo
   - *REDACTED*
 
 **Iron Fist**
@@ -573,8 +573,8 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Farigiraf
   - Deoxys-D
   - Houndoom
-		- Typhlosion + evo
-		- Rayquaza
+  - Typhlosion + evo
+  - Rayquaza
   - *REDACTED*
 
 **Sharpness**
@@ -583,7 +583,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Gallade
   - Kleavor
   - Scyther
-		- Sceptile + evo
+  - Sceptile + evo
 
 **Tough Claws**
 - 1.2× boost to contact (PHYSICAL) moves.
@@ -596,7 +596,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Metang
   - Beldum
   - Aerodactyl 
-		- Charizard + evo
+  - Charizard + evo
 
 **Skill Link**
 - Given to:
@@ -627,7 +627,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - *REDACTED*
 
 **Defiant**
-- Modernized to give +2 atk and scripted messages for cases of + 1 atk
+- Modernized to give +2 atk and scripted messages for cases of + 1 atk (ex: atk already at 5 stages it will say atk raised instead od sharply raised atk)
 - Given to:
   - Mankey
   - Primeape
@@ -638,7 +638,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Poochyena
   - Vigoroth
   - Regigigas (also got Guts)
-		- Swampert + evo
+  - Swampert + evo
   - *REDACTED*
 
 **Rivalry**
@@ -676,11 +676,13 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Scyther (also gets sharpness ability 1.2x + gets stab on slash) 
 - Scizor (also gets metal coat custom ability)
 - Blastoise + evo
+
 Note: this is still a 1.5x buff to moves under 61bp. Scizor was balanced around the exclusion of bullet punch, new move additions ,abilities, and improved weather setting.
 
 **Solid Rock**
 - Regirock
 - Rhyperior
+
 Note: this is 3/4x super effective damage
 
 **Tinted Lens** 
@@ -694,6 +696,7 @@ Note: this is 3/4x super effective damage
 - Yanmega
 - Wyrdeer
 - Meganium + evo
+
 Note: this is a 2x buff to not very effective moves
 ---
 
