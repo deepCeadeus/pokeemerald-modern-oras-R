@@ -186,6 +186,7 @@ Several existing encounters were reduced from 5% to 4% to make room.
 - **Metal Claw:** 65 BP, **20%** chance to flinch
 - **Poison Tail:** 70 BP, high crit ratio, **20%** poison chance
 - **Poison Sting:** 25 BP, high crit ratio, **30%** poison chance
+- **Twineedle:** 35 BP, double hit, **20%** poison chance
 - **Bubble:** 30 BP, **20%** chance to lower Speed
 - **ThunderShock:** 45 BP, **10%** paralysis chance
 - **Ember:** 45 BP, **20%** burn chance
@@ -647,8 +648,8 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Given to:
   - Nidoking Evo. line
   - Nidoqueen Evo. line
-  - Goldeen + Seaking (Territorial goldfish/betta)
-  - Barboach + Whiscash (Territorial catfish)
+  - Goldeen + Seaking
+  - Barboach + Whiscash
   - Beautifly
   - Latios
   - Latias
@@ -677,7 +678,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Scizor (also gets metal coat custom ability)
 - Blastoise + evo
 
-Note: this is still a 1.5x buff to moves under 61bp. Scizor was balanced around the exclusion of bullet punch, new move additions ,abilities, and improved weather setting.
+Note: this is still a 1.5x buff to moves under 61bp. Scizor was balanced around the exclusion of bullet punch with new move additions , new abilities, and improved weather setting.
 
 **Solid Rock**
 - Regirock
@@ -697,7 +698,7 @@ Note: this is 3/4x super effective damage
 - Wyrdeer
 - Meganium + evo
 
-Note: this is a 2x buff to not very effective moves
+Note: this is a 2x buff to not very effective moves (so 0.5x moves do 1x)
 ---
 
 ## Type-Changing Abilities
@@ -746,12 +747,15 @@ A workaround was applied so correct hold items give the 1.2× boost to type chan
 **Hail update** -> Blizzard is accurate in Hail (Gen IV), Ice types get 1.5x Defense boost in Hail (Gen IX snowscape)
 - NEW: ICE types get boost 1.3x to ICE MOVES 
 - **Restricted to type unlike sun/rain fire/water boosts. Have to be adapted to damaging weather.**
+- Adaptability style buff for matching weather to type.
 
 **Sandstorm update** -> Rock-type Pokemon get 1.5x Special Defense boost in sandstorm like gen iv.
 - NEW: ROCK types get boost 1.3x to ROCK MOVES
 - NEW: STEEL types get boost 1.3x to STEEL MOVES
 - NEW: GROUND types get boost 1.3x to GROUND MOVES
 - **Restricted to type unlike sun/rain fire/water boosts. Have to be adapted to damaging weather.**
+- Adaptability style buff for matching weather to type.
+- Example: Golem would get 1.5x Sp. Def boost and 1.3x boost to Ground and Rock moves but not Steel. I did this to differentiate the Sun/Rain weather providing global water or fire buffs/nerfs regardless of pokemon type. Sun/Rain are still the stronger 1.5x boost.
 
 **Drizzle**
 - Wingull
