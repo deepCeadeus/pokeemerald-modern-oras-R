@@ -542,7 +542,6 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
   - Corphish
   - Crawdaunt
   - Porygon-Z (also has Transistor)
-  - Deoxys-A
   - Beedrill
   - Blaziken + Evo
   - *REDACTED*
@@ -572,7 +571,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Given to:
   - Omastar (**LORD HELIX**)
   - Farigiraf
-  - Deoxys-D
+  - Deoxys
   - Houndoom
   - Typhlosion + evo
   - Rayquaza
@@ -677,12 +676,14 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Scyther (also gets sharpness ability 1.2x + gets stab on slash) 
 - Scizor (also gets metal coat custom ability)
 - Blastoise + evo
+- DeoxysA
 
 Note: this is still a 1.5x buff to moves under 61bp. Scizor was balanced around the exclusion of bullet punch with new move additions , new abilities, and improved weather setting.
 
 **Solid Rock**
 - Regirock
 - Rhyperior
+- DeoxysD
 
 Note: this is 3/4x super effective damage
 
@@ -697,6 +698,7 @@ Note: this is 3/4x super effective damage
 - Yanmega
 - Wyrdeer
 - Meganium + evo
+- All Deoxys forms get this as second Ability
 
 Note: this is a 2x buff to not very effective moves (so 0.5x moves do 1x)
 ---

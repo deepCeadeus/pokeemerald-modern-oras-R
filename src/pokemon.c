@@ -8498,6 +8498,7 @@ u8 GetAbilityBySpecies(u16 species, u8 abilityNum)
             || species == SPECIES_RAYQUAZA
             || species == SPECIES_LATIOS
             || species == SPECIES_LATIAS
+            || species == SPECIES_DEOXYS
             || species == SPECIES_DEOXYS_ATTACK
             || species == SPECIES_DEOXYS_DEFENSE
             || species == SPECIES_DEOXYS_SPEED)
