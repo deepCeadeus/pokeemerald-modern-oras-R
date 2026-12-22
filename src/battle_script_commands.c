@@ -1190,12 +1190,15 @@ static void Cmd_accuracycheck(void)
         if (gBattleMons[gBattlerTarget].ability == ABILITY_STENCH)
             calc = (calc * 90) / 100; // 1.1 Stench loss    
         if (gSaveBlock2Ptr->optionStyle == 1)
+            {
             if (gBattleMons[gBattlerAttacker].ability == ABILITY_HUSTLE && IS_TYPE_PHYSICAL(type))
                 calc = (calc * 80) / 100; // 1.2 hustle loss
+            }
         else if (gSaveBlock2Ptr->optionStyle == 0)
+            {
             if (gBattleMons[gBattlerAttacker].ability == ABILITY_HUSTLE && IS_MOVE_PHYSICAL(move))
                 calc = (calc * 80) / 100; // 1.2 hustle loss
-
+	    }
         if (gBattleMons[gBattlerTarget].item == ITEM_ENIGMA_BERRY)
         {
             holdEffect = gEnigmaBerries[gBattlerTarget].holdEffect;
