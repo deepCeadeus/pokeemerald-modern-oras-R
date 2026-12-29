@@ -174,6 +174,7 @@ Several existing encounters were reduced from 5% to 4% to make room.
 
 ### Buffed Moves
 - **Air Cutter:** 70 BP Special Atk
+- **Acid:** 40 BP boosted Sp Def down to 100% chance
 - **Sharpen:** Also boosts speed along with attack
 - **Steel Wing:** 70 BP, 20% chance to raise def up from 10%
 - **Rapid Spin:** 50 BP, Raises SPEED +1 stage (Modernized) 
