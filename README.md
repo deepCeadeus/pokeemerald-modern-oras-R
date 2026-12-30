@@ -416,8 +416,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 - Example: rest heals hp + status -> reduced sleep counter, heals 1/8 hp after taking dmg while asleep each turn. 
 
 **Truant**
-- Recovers 1/8 HP while sleeping each turn.
-- Still skips every other turn while awake. 
+- Recovers 1/8 HP while loafing around
 
 **Vital Spirit and Insomnia**
 - Vital Spirit prevents sleep and boosts fighting moves in a pinch
@@ -503,7 +502,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 
 **Guts(ATK) and Marvel Scale(DEF)**
 - Added a Guts Failsafe to activate at low HP
-- This exists as an alternative to Flame Orb
+- This just expands on the in game description that says ups stat if suffering (low hp is suffering)
 - Works Like Run Away
 - +1 ATK or DEF at 30% HP if <=DEFAULT ATK STAGE or DEF STAGE
 - Will only trigger if not under a status (STATUS1)
@@ -601,7 +600,7 @@ Abilities can be changed using the **Ability Changer in Lilycove City**.
 
 **Skill Link**
 - Given to:
-  - Ambipom (Check Egg Moves)
+  - Ambipom
   - Cloyster
   - Heracross (lost Swarm)
 
@@ -710,7 +709,7 @@ These abilities change move type and provide a 20% to the changed damage type.
 **Dragonize**
 - Feraligatr
 
-**Aerilize**
+**Aerilate**
 - Salamence
 - Pinsir
 - Pidgeot (Movepool leans towards special attacker)
@@ -732,7 +731,7 @@ Additional Scizor changes:
 - Gained Body Slam via tutor
 - Gained Mega Kick via tutor
 
-**Mind’s Eye** (Reworked to be similar to Dragonize)
+**Mind’s Eye** (Reworked)
 - Normal-type moves become Ghost-type
 - Bloodmoon Ursaluna
 - Typhlosion
@@ -915,7 +914,7 @@ A workaround was applied so correct hold items give the 1.2× boost to type chan
 - can either use insomnia (removes dark weakness) or minds eye (normal moves turn ghost and gains STAB on them)
 
 **Pinsir**
-- Now Bug/Flying (Mega themed) 
+- Now Bug/Ground
 
 **Scyther and Kabutops**
 - Both get 1.5x damage bonus (STAB) to Normal Type Slash 70bp

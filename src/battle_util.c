@@ -2879,9 +2879,8 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                     }
                     break;          
                 case ABILITY_TRUANT:
-                    gDisableStructs[gBattlerAttacker].truantCounter ^= 1;
-                    //TRUANT HEALS ON SLEEP STATUS
-                    if ((gBattleMons[battler].status1 & STATUS1_SLEEP)
+                    //TRUANT HEALS 
+                    if ((gDisableStructs[battler].truantCounter)
         		 && gBattleMons[battler].maxHP > gBattleMons[battler].hp)
                     {
                         gLastUsedAbility = ABILITY_TRUANT; // why
@@ -2892,6 +2891,8 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                         gBattleMoveDamage *= -1;
                         effect++;
                     }
+                    //
+                    gDisableStructs[gBattlerAttacker].truantCounter ^= 1;//the actual truant counter
                     break;
                 }
             }

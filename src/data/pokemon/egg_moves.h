@@ -443,6 +443,9 @@ const u16 gEggMoves[] = {
               MOVE_SMELLING_SALT,
               MOVE_SLEEP_TALK,
               MOVE_SNORE,
+              MOVE_SPIT_UP,
+              MOVE_STOCKPILE,
+              MOVE_SWALLOW,
               MOVE_SUBSTITUTE),
 
     egg_moves(KOFFING,
