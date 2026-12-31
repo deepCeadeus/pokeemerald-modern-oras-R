@@ -12402,14 +12402,16 @@ u8 GetTypeBySpecies(u16 species, u8 typeNum)
     || species == SPECIES_MAGMORTAR             //-Steel
     || species == SPECIES_CHIMECHO              //-Steel
     || species == SPECIES_YANMEGA               //+Flying, -Dragon
-    || species == SPECIES_HUNTAIL               //-Psychic
-    || species == SPECIES_GOREBYSS              //-Dark
-    || species == SPECIES_PINSIR                //-Flying
+    || species == SPECIES_HUNTAIL               //-Dark
+    || species == SPECIES_GOREBYSS              //-Psychic
+    || species == SPECIES_PINSIR                //-Ground
     || species == SPECIES_BLASTOISE             //-Steel
     || species == SPECIES_NINETALES             //-Ghost
     || species == SPECIES_BANETTE               //-Normal
-    || species == SPECIES_LEDIAN                //-Normal, +Bug
+    || species == SPECIES_LEDIAN                //-Normal, +Flying
     || species == SPECIES_SWELLOW               //-Fighting
+    || species == SPECIES_MISDREAVUS            //-Fairy
+    || species == SPECIES_MISMAGIUS             //-Fairy
     || species == SPECIES_AMPHAROS))            //-Dragon
     {
         if (typeNum == 1)

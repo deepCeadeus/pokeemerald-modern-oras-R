@@ -929,6 +929,8 @@ const u16 gEggMoves[] = {
               MOVE_SPITE,
               MOVE_DESTINY_BOND,
               MOVE_PSYCH_UP,
+              MOVE_HYPNOSIS,
+              MOVE_NIGHTMARE,
               MOVE_WISH,
               MOVE_IMPRISON),
 
