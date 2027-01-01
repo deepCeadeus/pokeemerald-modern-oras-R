@@ -2118,6 +2118,8 @@ static u8 LoadDynamicFollowerPalette(u16 species, u8 form, bool32 shiny) {
                 || species == SPECIES_VAPOREON
                 || species == SPECIES_JOLTEON
                 || species == SPECIES_FLAREON
+                || species == SPECIES_GLACEON
+                || species == SPECIES_LEAFEON
                 || species == SPECIES_REGICE
                 || species == SPECIES_HERACROSS
                 || species == SPECIES_HAUNTER

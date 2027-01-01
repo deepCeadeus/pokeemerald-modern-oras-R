@@ -510,6 +510,8 @@ const struct CompressedSpritePalette gMonShinyPaletteTable_Modern[] =
     SPECIES_SHINY_PAL(BLAZIKEN, gMonShinyPalette_Modern_Blaziken), //Just black
     SPECIES_SHINY_PAL(XATU, gMonShinyPalette_Modern_Xatu), //Just different looking
     SPECIES_SHINY_PAL(PARAS, gMonShinyPalette_Modern_Paras), //Blue mushroom
+    SPECIES_SHINY_PAL(GLACEON, gMonShinyPalette_Modern_Glaceon),
+    SPECIES_SHINY_PAL(LEAFEON, gMonShinyPalette_Modern_Leafeon),
     
     //Color saturation boost / lowered
     SPECIES_SHINY_PAL(CHINCHOU, gMonShinyPalette_Modern_Chinchou),

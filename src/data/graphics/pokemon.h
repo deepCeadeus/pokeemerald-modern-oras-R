@@ -3188,3 +3188,5 @@ const u32 gMonShinyPalette_Modern_Phanpy[] = INCBIN_U32("graphics/pokemon/phanpy
 const u32 gMonShinyPalette_Modern_Lapras[] = INCBIN_U32("graphics/pokemon/lapras/shiny_modern.gbapal.lz");
 const u32 gMonShinyPalette_Modern_Tentacool[] = INCBIN_U32("graphics/pokemon/tentacool/shiny_modern.gbapal.lz");
 const u32 gMonShinyPalette_Modern_Tentacruel[] = INCBIN_U32("graphics/pokemon/tentacruel/shiny_modern.gbapal.lz");
+const u32 gMonShinyPalette_Modern_Glaceon[] = INCBIN_U32("graphics/pokemon/glaceon/shiny_modern.gbapal.lz");
+const u32 gMonShinyPalette_Modern_Leafeon[] = INCBIN_U32("graphics/pokemon/leafeon/shiny_modern.gbapal.lz");
