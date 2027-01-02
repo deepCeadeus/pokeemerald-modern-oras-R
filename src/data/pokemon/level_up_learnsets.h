@@ -1626,8 +1626,8 @@ static const u16 sDewgongLevelUpLearnset[] = {
 
 static const u16 sGrimerLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_SPIT_UP),
-    LEVEL_UP_MOVE( 1, MOVE_STOCKPILE),
     LEVEL_UP_MOVE( 1, MOVE_SWALLOW),
+    LEVEL_UP_MOVE( 1, MOVE_STOCKPILE),
     LEVEL_UP_MOVE( 1, MOVE_POISON_GAS),
     LEVEL_UP_MOVE( 1, MOVE_POUND),
     LEVEL_UP_MOVE( 4, MOVE_HARDEN),
